@@ -67,7 +67,7 @@ h1 [lang] { display: inline-block; margin-left: .18em; color: var(--accent); fon
 .papers { margin-top: 8px; }
 .papers > li + li { border-top: 1px solid var(--rule); }
 .paper { display: grid; grid-template-columns: clamp(140px, 19%, 205px) minmax(0, 1fr); gap: clamp(22px, 3vw, 40px); align-items: center; padding: 23px 0; }
-.paper-image { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; border: 1px solid #dcd8ce; border-radius: 3px; background: #fff; }
+.paper-image { display: block; width: 100%; height: auto; border: 1px solid #dcd8ce; border-radius: 3px; background: #fff; }
 .venue { display: flex; align-items: center; flex-wrap: wrap; gap: .5em; color: var(--accent); font-size: .78rem; font-weight: 650; line-height: 1.5; }
 .meta-dot { color: var(--muted); }
 .grade { padding: .02em .52em; border: 1px solid #d5c6bf; border-radius: 3px; font-size: .69rem; letter-spacing: .035em; }
